@@ -1,0 +1,7 @@
+path: D:\FRP\dataset_yolo
+train: train/images
+val: val/images
+test: test/images
+
+nc: 10
+names: ['wall', 'chair', 'table', 'people', 'smartphone', 'Laptop', 'water purifier', 'refrigerator', 'washing machine', 'television']
